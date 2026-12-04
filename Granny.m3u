@@ -16,4 +16,4 @@ https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=aa
 #EXTINF:-1,Домашний
 http://185.46.16.239:8000/Domashniy
 #EXTINF:-1  tvg-logo="https://epg.iptvx.one/picons/sarafan.png",Сарафан
-http://195.158.223.132:8006/Sarafan
+http://api.dommir.top/ch/Sarafan_RU/tracks-v1a1/mono.m3u8
