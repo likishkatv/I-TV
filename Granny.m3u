@@ -14,6 +14,6 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=rX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=aao9O1K8FqL61fK8bigUVg&e=2090060158&scheme=https
 #EXTINF:-1,Домашний
-https://s.tivix.co/hlZHKMkooiNIKLwuJMQ9xQ/561/1790775997/index.m3u8
+http://185.46.16.239:8000/Domashniy
 #EXTINF:-1  tvg-logo="https://epg.iptvx.one/picons/sarafan.png",Сарафан
 http://195.158.223.132:8006/Sarafan
