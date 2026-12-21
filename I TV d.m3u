@@ -1,4 +1,4 @@
-#EXTM3U aspect-ratio=221:100 url-tvg="https://iptvx.one/EPG_LITE" tvg-shift= m3uautoload=1
+#EXTM3U aspect-ratio=221:100 url-tvg="http://epg.one/epg.xml" tvg-shift= m3uautoload=1
 #EXTINF:-1 group-title="Основные" tvg-id="pervy" tvg-shift=,Первый канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream3.cinerama.uz/1214/tracks-v1a1/mono.m3u8
@@ -14,13 +14,13 @@ http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/213/index.m3u8
 http://42f0004a.amazzin.pw/iptv/MFNLWBN4KNEYGE/9028/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="ntv-pl2",НТВ (+2)
 http://42f0004a.amazzin.pw/iptv/MFNLWBN4KNEYGE/713/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl4",НТВ (+4)
+#EXTINF:-1 group-title="Основные" tvg-id="2964",НТВ (+4)
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6024/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl4",НТВ (+4)
+#EXTINF:-1 group-title="Основные" tvg-id="2964",НТВ (+4)
 http://42f0004a.amazzin.pw/iptv/MFNLWBN4KNEYGE/6024/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl7",НТВ (+7)
+#EXTINF:-1 group-title="Основные" tvg-id="3028",НТВ (+7)
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6039/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="ntv-pl7",НТВ (+7)
+#EXTINF:-1 group-title="Основные" tvg-id="3028",НТВ (+7)
 http://42f0004a.amazzin.pw/iptv/MFNLWBN4KNEYGE/6039/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="ntv",НТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
@@ -43,12 +43,10 @@ http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 http://pl.seetv.cc/play/250/695C44464E250A5/mpegts
 #EXTINF:-1 group-title="Основные" tvg-id="match-premier" tvg-rec="7",Матч! Премьер HD
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/10021/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="match-premier",Матч!
-http://185.191.127.129:2095/play/live.php?mac=00:1A:79:48:A6:48&stream=1584719&extension=ts&play_token=sWDpY1FbHn
 #EXTINF:-1 group-title="Основные" tvg-id="match-tv" tvg-rec="7",Матч! HD
 http://63441366.ottolok.net/iptv/7NUVPEQF727A6C/212/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="match-tv",Матч! HD
-http://46.32.176.50/MatchTVHD/index.m3u8
+http://31.131.141.195:8000/play/1030/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="match-football1",Матч! Футбол 1 HD
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/222/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="match-football1", Матч! Футбол 1 HD
@@ -63,15 +61,15 @@ http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/206/index.m3u8
 http://63441366.ottolok.net/iptv/3DQSZ4MNE3D4K9/206/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="belarus5",Беларусь 5 HD
 https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus5.smil/playlist.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports",Setanta Sports 1 HD
+#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream8.cinerama.uz/1263/tracks-v1a1a2/mono.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports-plus",Setanta Sports 2 HD
+#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream8.cinerama.uz/1264/tracks-v1a1a2/mono.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports",Setanta Sports 1 HD
+#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/271/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports",Setanta Sports 1 HD
+#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/6541/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="okko-football" tvg-logo="https://iptvx.one/picons/okko-football.png",Окко Футбол HD
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/6554/index.m3u8
@@ -81,11 +79,11 @@ http://63441366.ottolok.net/iptv/7TLM6FFAYGGL4N/6554/index.m3u8
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/20138/index.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="okko-sport" tvg-logo="https://iptvx.one/picons/okko-sport.png" tvg-rec="3",Окко Спорт HD
 http://63441366.ottolok.net/iptv/7TLM6FFAYGGL4N/20138/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-kz",Setanta Qazaqstan
+#EXTINF:-1 group-title="Основные" tvg-id="2630" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Qazaqstan
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/2399/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports-plus" tvg-rec="3",Setanta Sports 2 HD
+#EXTINF:-1 group-title="Основные" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png" tvg-rec="3",Setanta Sports 2 HD
 http://63441366.ottolok.net/iptv/NX4R48ZBQKCMCF/270/index.m3u8
-#EXTINF:-1 group-title="Основные" tvg-id="match-nash-sport" tvg-logo="https://rufso.ru/wp-content/uploads/2020/03/vtUrJb8pXdngRkpBpj6H.png",Матч! Страна HD 
+#EXTINF:-1 group-title="Основные" tvg-id="match-nash-sport" tvg-logo="https://ramnet.ru/tv/logo/000001698.png",Матч! Страна HD 
 http://ru.iptv.monster/play/134/72C7877723CCDE9/video.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="match-igra",Матч! Игра HD
 http://87.120.142.11:18000/Match!Igra
@@ -97,7 +95,7 @@ http://87.120.142.11:18000/Match!Arena
 http://31.148.48.15:80/Match_Arena_HD/index.m3u8?token=test
 #EXTINF:-1 group-title="Основные" tvg-id="tochka-otryva",Точка отрыва
 udp://@234.30.30.49:3049
-#EXTINF:-1 group-title="Основные" tvg-id="rtr-planeta-eu",РТР-Планета (Европа)
+#EXTINF:-1 group-title="Основные" tvg-id="2547",РТР-Планета (Европа)
 http://rr3.tvdosug.net/~109e1a3c05fcad5b22d13b9453dc0db5122/48
 #EXTINF:-1 group-title="Основные" tvg-id="domkino",Дом Кино
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
@@ -111,10 +109,10 @@ https://stream3.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Основные" tvg-id="telekafe",Телекафе
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 udp://@234.30.30.56:3056
-#EXTINF:-1 group-title="Основные" tvg-logo="http://epg.one/img/2654.png",Ózbekiston 24 HD
+#EXTINF:-1 group-title="Основные" tvg-id="7932" tvg-logo="http://epg.one/img/2654.png",Ózbekiston 24 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream3.cinerama.uz/1011/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Основные" tvg-logo="https://media.mediabay.uz/www_data/newlogos/channels/UzReport.218.png",UzReport
+#EXTINF:-1 group-title="Основные" tvg-id="11958" tvg-logo="https://media.mediabay.uz/www_data/newlogos/channels/UzReport.218.png",UzReport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream3.cinerama.uz/1015/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Основные" tvg-logo="http://epg.one/img2/2647.png",UZSport
@@ -176,10 +174,10 @@ https://cdn.ntv.ru/ntv1/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ntv-pl2",НТВ (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv2/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ntv-pl4",НТВ (+4)
+#EXTINF:-1 group-title="Россия" tvg-id="2964",НТВ (+4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv4/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ntv-pl7",НТВ (+7)
+#EXTINF:-1 group-title="Россия" tvg-id="3028",НТВ (+7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv7/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ntv-xit" tvg-logo="http://epg.one/img/2041.png",НТВ Хит
@@ -516,7 +514,7 @@ http://tele5.megatv.fun/iptv/KE2C82KZRQGEC4/986/index.m3u8
 https://stream3.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Новости" tvg-id="solovjinypomiot" tvg-logo="https://tvtvtv.ru/icons/solovyev_live.png",Соловьев Live HD
 http://178.212.71.253:8000/play/111/index.m3u8
-#EXTINF:-1 group-title="Новости" tvg-id="cctv-ru" tvg-logo="https://o.dlf.pt/dfpng/smallpng/240-2408082_cgtn-logo-hd-png-download.png",CGTN
+#EXTINF:-1 group-title="Новости" tvg-id="2268" tvg-logo="http://epg.one/img/2267.png",CGTN
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 
 #EXTINF:-1 group-title="Кино" tvg-id="retro-tv",Ретро ТВ
@@ -524,7 +522,7 @@ http://194.158.218.123:8880/Retrotv/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="tv3-ru",ТВ3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream3.cinerama.uz/1435/index.m3u8
-#EXTINF:-1 group-title="Кино" tvg-id="pobeda" tvg-logo="https://tvtvtv.ru/icons/pobeda.png" tvg-rec="3",Победа HD
+#EXTINF:-1 group-title="Кино" tvg-id="pobeda" tvg-logo="http://epg.one/img2/2447.png" tvg-rec="3",Победа HD
 http://63441366.ottolok.net/iptv/3DQSZ4MNE3D4K9/5052/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="indiyskoe-kino",Индийское кино
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
