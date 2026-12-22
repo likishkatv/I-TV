@@ -682,35 +682,35 @@ http://63441366.ottolok.net/iptv/3DQSZ4MNE3D4K9/2052/index.m3u8
 
 #EXTINF:-1 group-title="Регионы" tvg-id="sankt-peterburg" tvg-logo="https://iptvx.one/picons/sankt-peterburg.png",Санкт-Петербург HD
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/715/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="49kanal" tvg-logo="https://picon.pp.ua/49kanal.png",49 канал (Новосибирск)
+#EXTINF:-1 group-title="Регионы" tvg-id="4625" tvg-logo="https://picon.pp.ua/49kanal.png",49 канал (Новосибирск)
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/10034/index.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="pervy-pskovsky" tvg-logo="http://epg.one/img2/6667.png",Первый Псковский
 http://live-3.otcnet.ru/pskov/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="pervy-yaroslavsky" tvg-logo="https://1yar.tv/gallery/news/2025/03/246765/3.jpeg",Первый Ярославский
+#EXTINF:-1 group-title="Регионы" tvg-id="88051" tvg-logo="https://1yar.tv/gallery/news/2025/03/246765/3.jpeg",Первый Ярославский
 https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="pervy-tulsky" tvg-logo="https://ocktula.ru/images/news_2020/ocrk/1-tul.jpeg",Первый Тульский
+#EXTINF:-1 group-title="Регионы" tvg-id="6675" tvg-logo="https://ocktula.ru/images/news_2020/ocrk/1-tul.jpeg",Первый Тульский
 http://5.164.24.83/tula/1tv_hi/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="svoyo-tv-stavropol" tvg-logo="http://epg.one/img/7692.png",Своё ТВ
+#EXTINF:-1 group-title="Регионы" tvg-id="11704" tvg-logo="http://epg.one/img/7692.png",Своё ТВ
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="4kanal-piatnica" tvg-logo="https://iptvx.one/picons/4kanal-piatnica.png",4 канал Екатеринбург
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-logo="https://iptvx.one/picons/7tv.png",7 TV
+#EXTINF:-1 group-title="Регионы" tvg-id="5823" tvg-logo="https://iptvx.one/picons/7tv.png",7 Канал
 http://v4.proofix.ru:80/7tv-live/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="8kanal-eu",8 Канал
+#EXTINF:-1 group-title="Регионы" tvg-id="4659",8 Канал
 http://v4.proofix.ru:80/8tv-europe/index.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="10-rentv" tvg-logo="https://epg.iptvx.one/picons/10-rentv.png",10 канал (Саранск)
 https://live-10chanel.cdnvideo.ru/10chanel/streamtr_1/playlist.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="express" tvg-logo="https://epg.iptvx.one/picons/express.png",11 канал (Пенза) 
 http://85.234.33.63/stream/c11.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="12-omsk",12 Канал HD 
+#EXTINF:-1 group-title="Регионы" tvg-id="5841",12 Канал HD 
 http://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="12-omsk",12 Канал (Омск)
 http://12channel.bonus-tv.ru/cdn/12channel/playlist_sdhigh.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="26-region" tvg-logo="https://iptvx.one/picons/26-region.png",26 Регион ТВ
 http://live.26region.tv/app2/stream_bypass/playlist.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="surgut" tvg-logo="https://iptvx.one/picons/86-surgut.png",86 Канал HD (Сургут)
+#EXTINF:-1 group-title="Регионы" tvg-id="6791" tvg-logo="https://iptvx.one/picons/86-surgut.png",86 Канал HD (Сургут)
 https://sitv.ru/hls/s861024.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="ramenskoe-tv" tvg-logo="https://iptvx.one/picons/ramenskoe-tv.png",Раменское ТВ
+#EXTINF:-1 group-title="Регионы" tvg-id="6763" tvg-logo="https://iptvx.one/picons/ramenskoe-tv.png",Раменское ТВ
 https://e10-ll.facecast.net/rtv/0.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="millet" tvg-logo="https://iptvx.one/picons/millet.png",Миллет
 http://live.trkmillet.ru/millet/index.m3u8
@@ -718,17 +718,17 @@ http://live.trkmillet.ru/millet/index.m3u8
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Logo_Yamal1.png/1200px-Logo_Yamal1.png",Ямал 1 HD 
 https://stream.yamal1.ru/hls/live/stream.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="yamal-region",Ямал-Регион HD
+#EXTINF:-1 group-title="Регионы" tvg-id="9329",Ямал-Регион HD
 https://bl.webcaster.pro/media/playlist/free_eb0182bd41004b93570aa08119ad9151/4_97090908/480p/5b7cf483e6b0ccafcd0c6e9052677dbc/4846138545.m3u8?sr=5919&live=15&ref=https%3A%2F%2Ftelevision-live.com%2F
 #EXTINF:-1 group-title="Регионы" tvg-id="vremia",Время
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/9298/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="360-podmoskovie",360° Подмосковье HD
+#EXTINF:-1 group-title="Регионы" tvg-id="2265",360° Подмосковье HD
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/825/index.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="matur-tv" tvg-logo="https://iptvx.one/picons/matur-tv.png",Матур ТВ
+#EXTINF:-1 group-title="Регионы" tvg-id="5765" tvg-logo="https://iptvx.one/picons/matur-tv.png",Матур ТВ
 http://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="kuraj" tvg-logo="https://iptvx.one/picons/kuraj.png",Курай TV
+#EXTINF:-1 group-title="Регионы" tvg-id="2410" tvg-logo="https://iptvx.one/picons/kuraj.png",Курай TV
 https://bsttv.bonus-tv.ru/cdn/kurai/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Регионы" tvg-id="tvk-krasnoyarsk" tvg-logo="http://epg.one/img/5821.png",ТВК HD
+#EXTINF:-1 group-title="Регионы" tvg-id="5821" tvg-logo="http://epg.one/img/5821.png",ТВК HD
 https://air.tvk6.ru/tvk24/tracks-v2a1/mono.m3u8
 
 #EXTINF:-1 group-title="Матч! Премьер" tvg-id="match-premier",Матч! Премьер HD
@@ -1670,13 +1670,13 @@ http://127.0.0.1:6878/ace/getstream?id=92f8939c7bff6bcb7e6da39379bb3d7a6a76693f&
 http://127.0.0.1:6878/ace/getstream?infohash=65ae3e0427ef14d9ef88f0183c011e6ff42ca062
 #EXTINF:-1 group-title="Acestream" tvg-id="okko-sport" tvg-logo="https://iptvx.one/picons/okko-sport.png",Окко Спорт HD
 http://127.0.0.1:6878/ace/getstream?id=78637dab85e7948057165ad0c80b3db475dd9c3d
-#EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img2/7534.png",PimpleTV М!П
+#EXTINF:-1 group-title="Acestream" tvg-id="2250" tvg-logo="http://epg.one/img2/7534.png",PimpleTV М!П
 http://127.0.0.1:6878/ace/getstream?id=016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc
-#EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img2/7534.png",PimpleTV М!
+#EXTINF:-1 group-title="Acestream" tvg-id="2051" tvg-logo="http://epg.one/img2/7534.png",PimpleTV М!
 http://127.0.0.1:6878/ace/getstream?id=e38b33c56332de27ff25df223cdf488b1ec6051f&lang
-#EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img2/7534.png",PimpleTV Окко
+#EXTINF:-1 group-title="Acestream" tvg-id="9325" tvg-logo="http://epg.one/img2/7534.png",PimpleTV Окко
 http://127.0.0.1:6878/ace/getstream?id=bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c&pid=6419
-#EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img2/7534.png",PimpleTV Setanta
+#EXTINF:-1 group-title="Acestream" tvg-id="7517" tvg-logo="http://epg.one/img2/7534.png",PimpleTV Setanta
 http://127.0.0.1:6878/ace/getstream?id=8442b5c7c99e5af57c2c40c1e28153072968988a&pid=28285
 #EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img2/7534.png",PimpleTV
 http://127.0.0.1:6878/ace/getstream?id=350b2044f1c9e87e18d8fbda1bcc456c22cf9296&pid=2643
@@ -1690,11 +1690,11 @@ http://127.0.0.1:6878/ace/getstream?infohash=626c5326f29984bbedceee04c9694a0447b
 http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
 #EXTINF:-1 group-title="Acestream" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
 http://127.0.0.1:6878/ace/getstream?infohash=fded295edff9d57adb77cf02a08c5f2fcb9e608b
-#EXTINF:-1 group-title="Acestream" tvg-logo="http://epg.one/img/4570.png",Sky Sports Football 
+#EXTINF:-1 group-title="Acestream" tvg-id="4570" tvg-logo="http://epg.one/img/4570.png",Sky Sports Football 
 http://127.0.0.1:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d&.mp4
-#EXTINF:-1 group-title="Acestream" tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1-fr.png",beIN Sports HD 1
+#EXTINF:-1 group-title="Acestream" tvg-id="3873" tvg-logo="https://iptvx.one/picons/bein-sport-1-fr.png",beIN Sports HD 1
 http://127.0.0.1:6878/ace/getstream?id=118416583faa3fb4f03800173429b6b844b43a52
-#EXTINF:-1 group-title="Acestream" tvg-id="bein-sport-2" tvg-logo="https://iptvx.one/picons/bein-sport-2-fr.png",beIN Sports HD 2
+#EXTINF:-1 group-title="Acestream" tvg-id="3870" tvg-logo="https://iptvx.one/picons/bein-sport-2-fr.png",beIN Sports HD 2
 http://127.0.0.1:6878/ace/getstream?id=48bee10b883f17c7186d60f1e8022dca0ba41a05
 #EXTINF:-1 group-title="Acestream" tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1-fr.png",BeIN Sports 1 
 http://127.0.0.1:6878/ace/getstream?id=bba1905fcd1c4975aec544047bf8e4cd23ce3fe0&.mp4
