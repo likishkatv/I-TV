@@ -1,4 +1,4 @@
-#EXTM3U aspect-ratio=221:100 url-tvg="http://epg.one/epg.xml,http://www.teleguide.info/download/new3/jtv.zip" tvg-shift= m3uautoload=1
+#EXTM3U aspect-ratio=221:100 url-tvg="http://epg.one/epg.xml," tvg-shift= m3uautoload=1
 #EXTINF:-1 group-title="Основные" tvg-id="pervy" tvg-shift=,Первый канал HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://stream3.cinerama.uz/1214/tracks-v1a1/mono.m3u8
@@ -136,29 +136,15 @@ http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6037/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="pervy-pl8",Первый канал (+8)
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6050/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="rossia1",Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1",Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/spb/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl1",Россия 1  (-1)
-http://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl1",Россия 1  (+1)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/saratov/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия"  tvg-id="rossia1-pl2",Россия 1  (+2)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ekaterinburg/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl3",Россия 1  (+3)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/omsk/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl4",Россия 1  (+4)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/barnaul/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl5",Россия 1  (+5)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/irkutsk/russia1-sd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl6",Россия 1  (+6)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chita/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl7",Россия 1  (+7)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/habarovsk/russia1-hd/index.m3u8
+https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
+#EXTINF:-1 group-title="Россия"  tvg-id="3000",Россия 1  (+2)
+http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6011/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="3001",Россия 1  (+4)
+http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6022/index.m3u8
+#EXTINF:-1 group-title="Россия" tvg-id="3002",Россия 1  (+6)
+http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6038/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="rossia1-pl8",Россия 1  (+8)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/magadan/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="rossia-24",Россия 1  (+9)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/anadyr/russia1-sd/index.m3u8
+http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6051/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="rtr-planeta-eu",РТР-Планета
 https://streaming.thestream.cyou/live/211.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="moskva-24",Москва-24
@@ -168,10 +154,10 @@ http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/505/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="ntv",НТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ntv-pl1",НТВ (+1)
+#EXTINF:-1 group-title="Россия" tvg-id="ntv-pl1" tvg-shift="-1",НТВ (+1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv1/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="ntv-pl2",НТВ (+2)
+#EXTINF:-1 group-title="Россия" tvg-id="2036",НТВ (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 https://cdn.ntv.ru/ntv2/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="2964",НТВ (+4)
@@ -201,7 +187,7 @@ http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdlow.m3u8
 https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="zvezda" tvg-name="Звезда",Звезда
 http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="zvezda-pl4" tvg-name="Звезда",Звезда (+4)
+#EXTINF:-1 group-title="Россия" tvg-id="zvezda-pl4" tvg-shift="-4",Звезда (+4)
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6033/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="zvezda-pl7" tvg-name="Звезда",Звезда (+7)
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6047/index.m3u8
@@ -213,9 +199,9 @@ http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/19230/index.m3u8
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/237/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="tnt-pl2",ТНТ (+2)
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/6020/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="tnt-pl4",ТНТ (+4)
+#EXTINF:-1 group-title="Россия" tvg-id="3023",ТНТ (+4)
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/6035/index.m3u8
-#EXTINF:-1 group-title="Россия" tvg-id="tnt-pl7",ТНТ (+7)
+#EXTINF:-1 group-title="Россия" tvg-id="3024",ТНТ (+7)
 http://63441366.ottolok.net/iptv/KE2C82KZRQGEC4/6049/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="tnt-int-by",ТНТ International
 http://85.187.13.40:18000/tntint
@@ -230,7 +216,7 @@ http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/6027/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="sankt-peterburg" tvg-logo="https://picon.pp.ua/sankt-peterburg.png",Санкт-Петербург
 http://63441366.ottolok.net/iptv/MFNLWBN4KNEYGE/715/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="lot-47" tvg-logo="https://picon.pp.ua/lot-47.png",Лен ТВ 24
-https://salam-mskugr-11.rutube.ru/dive/river-3-338.rutube.ru/8mhC4wSo3gNC0q1OoTVBpg/stream/genetta-524.ost.rutube.ru/slzPhmTe9bZJs0oGLAs3rA/1746821124/dd022de9cc6c8af89409513fa0a6117a/1080p_stream.m3u8
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="match-premier" tvg-rec="7" timeshift="5",Матч! Премьер HD
 http://63441366.ottolok.net/iptv/2Q4RBSN8XCUHSU/10021/index.m3u8
 #EXTINF:-1 group-title="Россия" tvg-id="match-premier" tvg-rec="7",Матч! Премьер HD
