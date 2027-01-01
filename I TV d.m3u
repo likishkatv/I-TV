@@ -667,8 +667,10 @@ http://63441366.ottolok.net/iptv/3DQSZ4MNE3D4K9/9180/index.m3u8
 http://63441366.ottolok.net/iptv/3DQSZ4MNE3D4K9/2052/index.m3u8
 
 #EXTINF:-1 group-title="Регионы" tvg-id="sankt-peterburg" tvg-logo="https://iptvx.one/picons/sankt-peterburg.png",Санкт-Петербург HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="4625" tvg-logo="https://picon.pp.ua/49kanal.png",НСК 49 (Новосибирск)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/variant.m3u8
 #EXTINF:-1 group-title="Регионы" tvg-id="pervy-pskovsky" tvg-logo="http://epg.one/img2/6667.png",Первый Псковский
 http://live-3.otcnet.ru/pskov/index.m3u8
