@@ -765,18 +765,18 @@ http://63441366.ottolok.net/iptv/D9FQVQDE6VFTNV7A6AAH97S3/10021/index.m3u8
 #EXTINF:-1 group-title="М!П" tvg-id="match-premier" tvg-rec="7" tvg-rec="7",Матч! Премьер HD
 http://63441366.ottolok.net/iptv/CF9WU32X7AZ3KM/10021/index.m3u8
 
-#EXTINF:-1  group-title="Сетанта" tvg-id="setanta-sports"  tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta 1 HD
-http://pl.seetv.cc/play/942/695C44464E250A5/mpegts
-#EXTINF:-1 group-title="Сетанта" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta 2 HD
-http://pl.seetv.cc/play/943/695C44464E250A5/mpegts
 #EXTINF:-1  group-title="Сетанта" tvg-id="setanta-sports"  tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
-http://pl.seetv.cc/play/942/75BA4FC1CA5013E/video.m3u8
+http://neudns.com:80/play/live.php?mac=00:1A:79:1F:10:60&stream=1371843&extension=ts&play_token=USeMj0wB86
+#EXTINF:-1 group-title="Сетанта" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
+http://neudns.com:80/play/live.php?mac=00:1A:79:1F:10:60&stream=1371844&extension=ts&play_token=nrQv8vnMGH
+#EXTINF:-1  group-title="Сетанта" tvg-id="setanta-sports"  tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
+http://neudns.com:80/play/live.php?mac=00:1A:79:10:DE:F9&stream=1371843&extension=ts&play_token=DQvCsdPssr
 #EXTINF:-1  group-title="Сетанта" tvg-id="setanta-sports"  tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4498.png",Setanta Sports 1 HD
 http://mags.abcdxyz.one:80/play/live.php?mac=A0:BB:3E:3D:35:8A&stream=975231&extension=ts&play_token=n3rwTr89fG
 #EXTINF:-1 group-title="Сетанта" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
 http://mags.abcdxyz.one:80/play/live.php?mac=A0:BB:3E:3D:35:8A&stream=975204&extension=ts&play_token=HT4T6YLoOG
 #EXTINF:-1 group-title="Сетанта" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
-http://rr2.1ott.net/~109e1a3c05fcad5b22d13b9453dc0db5122/63626/hlsx/pl.m3u8
+http://neudns.com:80/play/live.php?mac=00:1A:79:10:DE:F9&stream=1371844&extension=ts&play_token=h0MgdbuYb5
 #EXTINF:-1 group-title="Сетанта" tvg-id="setanta-sports-plus" tvg-logo="https://beeline.kz/binaries/content/gallery/about/beetv_logos/last/4499.png",Setanta Sports 2 HD
 http://rr2.73mtv.org/~109e1a3c05fcad5b22d13b9453dc0db5122/63626/hls/pl.m3u8
 
